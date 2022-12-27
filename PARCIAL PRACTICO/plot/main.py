@@ -2,6 +2,8 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 
+import utils.transport
+import utils.session
 #plt.style.use('seaborn')
 
 a = np.loadtxt('time.txt')
